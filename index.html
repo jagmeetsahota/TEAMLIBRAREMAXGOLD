@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jagmeet Sahota | Sell Fast with Team Libra</title>
+  <meta name="description" content="Struggling to sell in this market? Jagmeet Sahota and Team Libra help homeowners sell smarter and faster. Chat on WhatsApp for a free home selling strategy." />
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #071a3d 0%, #0b2657 100%);
+      color: #fff;
+      line-height: 1.5;
+    }
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .section {
+      padding: 24px 18px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 28px;
+      align-items: center;
+      min-height: 72vh;
+    }
+    .logo {
+      width: 185px;
+      max-width: 100%;
+      display: block;
+      margin-bottom: 18px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 8px 10px;
+    }
+    h1 {
+      font-size: 58px;
+      line-height: 1.02;
+      margin: 0 0 14px;
+      letter-spacing: -1px;
+    }
+    .accent { color: #ff3131; }
+    .lead {
+      font-size: 20px;
+      color: #e6efff;
+      max-width: 680px;
+      margin-bottom: 18px;
+    }
+    .points {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 18px;
+      padding: 18px;
+      margin: 18px 0 20px;
+      backdrop-filter: blur(4px);
+    }
+    .points div { margin: 8px 0; }
+    .awards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .award {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      background: #0f2858;
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+    }
+    .award-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      background: linear-gradient(180deg, #ffe7a3 0%, #d7a93f 100%);
+      color: #3a2a00;
+      flex-shrink: 0;
+    }
+    .award-title {
+      font-weight: 700;
+      font-size: 18px;
+      margin-bottom: 2px;
+    }
+    .award-sub {
+      font-size: 14px;
+      color: #dce7ff;
+    }
+    .hero-image-wrap {
+      text-align: center;
+    }
+    .hero-image {
+      width: 100%;
+      max-width: 430px;
+      border-radius: 22px;
+      display: block;
+      margin: 0 auto;
+      box-shadow: 0 20px 55px rgba(0,0,0,0.34);
+      background: rgba(255,255,255,0.08);
+    }
+    .section-title {
+      font-size: 38px;
+      margin: 0 0 10px;
+      color: #fff;
+    }
+    .section-text {
+      color: #dfe9ff;
+      margin: 0 0 20px;
+      max-width: 760px;
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 18px 0 22px;
+    }
+    .trust-item, .form-card {
+      background: #fff;
+      color: #111;
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 14px 40px rgba(0,0,0,0.18);
+    }
+    .trust-item h3 {
+      margin: 0 0 8px;
+      color: #071a3d;
+      font-size: 21px;
+    }
+    .trust-item p {
+      margin: 0;
+      color: #444;
+      font-size: 15px;
+    }
+    .form-card {
+      margin-top: 10px;
+    }
+    .form-card h2 {
+      margin: 0 0 8px;
+      color: #071a3d;
+      font-size: 34px;
+      line-height: 1.1;
+    }
+    .form-sub {
+      color: #444;
+      margin-bottom: 14px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 14px 15px;
+      margin: 8px 0;
+      border: 1px solid #cfd5df;
+      border-radius: 12px;
+      font-size: 16px;
+      font-family: inherit;
+    }
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+    button, .sticky-btn {
+      width: 100%;
+      border: none;
+      border-radius: 12px;
+      background: #25D366;
+      color: white;
+      padding: 16px 18px;
+      margin-top: 10px;
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.24);
+    }
+    .contact {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .contact div {
+      background: rgba(255,255,255,0.08);
+      border-radius: 14px;
+      padding: 12px;
+      border: 1px solid rgba(255,255,255,0.12);
+      color: #eef4ff;
+    }
+    .contact strong {
+      display: block;
+      margin-bottom: 4px;
+      color: #fff;
+    }
+    .sticky-btn {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      width: auto;
+      padding: 15px 18px;
+      z-index: 1000;
+    }
+    @media (max-width: 920px) {
+      .hero { grid-template-columns: 1fr; min-height: auto; }
+      h1 { font-size: 42px; }
+      .awards, .trust-grid { grid-template-columns: 1fr; }
+      .contact { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 560px) {
+      .section { padding: 18px 14px; }
+      h1 { font-size: 34px; }
+      .lead { font-size: 17px; }
+      .section-title { font-size: 30px; }
+      .form-card h2 { font-size: 28px; }
+      .contact { grid-template-columns: 1fr; }
+      .logo { width: 150px; }
+      .sticky-btn {
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="section hero">
+      <div>
+        <img src="remax-logo.jpeg" alt="RE/MAX Logo" class="logo" />
+        <h1>Struggling to <span class="accent">SELL</span><br />in this market?</h1>
+        <p class="lead">Don’t let mortgage shortfalls and monthly carrying costs drain your savings. Jagmeet Sahota and Team Libra help homeowners sell smarter and faster in today’s market.</p>
+
+        <div class="points">
+          <div>1) Help is here if you are struggling to sell in this market.</div>
+          <div>2) Don’t bleed your savings every month to cover extra expenses and mortgage shortfalls.</div>
+          <div>3) Sell fast with Jagmeet Sahota and Team Libra.</div>
+        </div>
+
+        <div class="awards">
+          <div class="award">
+            <div class="award-icon">🏆</div>
+            <div>
+              <div class="award-title">2X RE/MAX 100% Club</div>
+              <div class="award-sub">Recognized for strong individual performance.</div>
+            </div>
+          </div>
+          <div class="award">
+            <div class="award-icon">🏆</div>
+            <div>
+              <div class="award-title">2X Platinum Team Award</div>
+              <div class="award-sub">Proven team success with Team Libra.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <img src="headshot.jpeg" alt="Jagmeet Sahota" class="hero-image" />
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Get Your Free Home Selling Strategy</h2>
+      <p class="section-text">This page is built to convert seller leads fast. Visitors can send their details directly to your WhatsApp and start the conversation immediately.</p>
+
+      <div class="trust-grid">
+        <div class="trust-item">
+          <h3>Proven Results</h3>
+          <p>Award-winning real estate service focused on sellers, investors, and families who want a strong result.</p>
+        </div>
+        <div class="trust-item">
+          <h3>Smart Strategy</h3>
+          <p>Clear positioning, strong marketing, and practical advice designed for today’s slower market.</p>
+        </div>
+        <div class="trust-item">
+          <h3>Client First</h3>
+          <p>Your goals come first. Every step is built to protect your time, money, and peace of mind.</p>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h2>Chat on WhatsApp</h2>
+        <div class="form-sub">Fill in your name and start the conversation right away.</div>
+
+        <input type="text" id="leadName" placeholder="Full Name (required)" />
+        <input type="email" id="leadEmail" placeholder="Email Address (optional)" />
+        <textarea id="leadMessage" placeholder="Tell me about your situation (optional)"></textarea>
+
+        <button onclick="sendLeadToWhatsApp()">Start WhatsApp Chat</button>
+      </div>
+
+      <div class="contact">
+        <div><strong>Direct</strong>647-928-5800</div>
+        <div><strong>Email</strong>Infojagmeetsahota@gmail.com</div>
+        <div><strong>Office</strong>905-456-1010</div>
+        <div><strong>Brokerage</strong>RE/MAX Gold Realty Inc. Brokerage</div>
+      </div>
+    </section>
+  </div>
+
+  <a class="sticky-btn" href="https://wa.me/16479285800" target="_blank" rel="noopener">WhatsApp Jagmeet</a>
+
+  <script>
+    function sendLeadToWhatsApp() {
+      const name = document.getElementById('leadName').value.trim();
+      const email = document.getElementById('leadEmail').value.trim();
+      const message = document.getElementById('leadMessage').value.trim();
+
+      if (!name) {
+        alert('Please enter your full name.');
+        return;
+      }
+
+      const lines = [
+        'Hello Jagmeet,',
+        '',
+        'Name: ' + name,
+        'Email: ' + (email || '-'),
+        'Message: ' + (message || '-')
+      ];
+
+      const text = encodeURIComponent(lines.join('\n'));
+      const url = 'https://wa.me/16479285800?text=' + text;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
